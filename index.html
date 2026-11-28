@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adarsh Shukla | Assistant Professor Candidate, Computer Science</title>
+
+<meta name="description" content="Adarsh Shukla: Assistant Professor candidate in Computer Science. Ph.D. scholar in AI and Indian Classical Music with 8+ years of software engineering experience.">
+
+<meta name="keywords" content="Adarsh Shukla, Assistant Professor, Computer Science, AI, Cybersecurity, Software Engineering, Academic Research">
+
+<style>
+:root {
+  --navy: #101e33;
+  --navy2: #172c46;
+  --gold: #c8a45d;
+  --gold-light: #e3ca91;
+  --white: #ffffff;
+  --muted: #aebbd0;
+  --bg: #f5f6f8;
+  --ink: #1c2939;
+  --border: #e3e7ed;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.75;
+  background: white;
+}
+
+a { text-decoration: none; }
+
+.container {
+  width: min(1120px, 88%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy);
+  border-bottom: 1px solid #34435a;
+}
+
+.nav-inner {
+  width: min(1200px, 92%);
+  margin: auto;
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 13px;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.nav-cta {
+  border: 1px solid var(--gold);
+  padding: 8px 15px;
+  color: var(--gold) !important;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, #29425d 0, transparent 38%),
+    linear-gradient(120deg, var(--navy), #172e49);
+  color: white;
+  padding: 105px 0 95px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "AS";
+  position: absolute;
+  right: 5%;
+  bottom: -100px;
+  font-size: 330px;
+  font-weight: 900;
+  color: rgba(255,255,255,.025);
+  pointer-events: none;
+}
+
+.eyebrow {
+  color: var(--gold-light);
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 70px);
+  line-height: 1.15;
+  margin: 18px 0;
+  letter-spacing: -2px;
+}
+
+.hero h2 {
+  font-size: clamp(17px, 3vw, 23px);
+  color: var(--gold-light);
+  font-weight: 400;
+}
+
+.hero p {
+  max-width: 740px;
+  margin: 23px 0;
+  color: #d4dce7;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 23px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: .2s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover { background: var(--gold-light); }
+
+.btn-outline {
+  border: 1px solid var(--gold);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* STATS */
+
+.stats {
+  background: var(--navy2);
+  color: white;
+  padding: 30px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  color: var(--gold);
+  font-size: 29px;
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* SECTIONS */
+
+section { padding: 85px 0; }
+
+.section-dark {
+  background: var(--navy);
+  color: white;
+}
+
+.section-light { background: var(--bg); }
+
+.section-heading { margin-bottom: 35px; }
+
+.section-heading small {
+  color: #a47f37;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 34px;
+  margin-top: 7px;
+}
+
+.section-dark .section-heading h2 { color: white; }
+
+.section-heading h2::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  background: var(--gold);
+  margin-top: 12px;
+}
+
+.intro {
+  font-size: 16px;
+  max-width: 900px;
+  color: #536174;
+}
+
+.section-dark .intro { color: #c6d0de; }
+
+/* CARDS */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 26px;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(16,30,51,.08);
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #647184;
+  font-size: 14px;
+}
+
+.card-icon {
+  color: var(--gold);
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+/* RESEARCH */
+
+.research-item {
+  background: white;
+  padding: 24px;
+  border: 1px solid var(--border);
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.research-item h3 {
+  font-size: 16px;
+  color: var(--navy);
+}
+
+.research-item p {
+  font-size: 13px;
+  color: #657386;
+}
+
+.research-item a {
+  color: #9b762e;
+  font-weight: 700;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.status {
+  font-size: 11px;
+  background: #edf3e9;
+  color: #436c3e;
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+
+/* SKILLS */
+
+.skill-group { margin-bottom: 25px; }
+
+.skill-group h3 {
+  color: var(--gold-light);
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tag {
+  border: 1px solid #516078;
+  padding: 6px 13px;
+  color: #e2e8f0;
+  font-size: 13px;
+}
+
+/* TIMELINE */
+
+.timeline {
+  border-left: 2px solid var(--gold);
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -35px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+
+.timeline-item h3 { color: var(--navy); }
+.timeline-item p { color: #647184; font-size: 14px; }
+
+.date {
+  color: #9b762e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* CV */
+
+.cv-box {
+  background: linear-gradient(120deg, #172c46, #263e5b);
+  color: white;
+  padding: 40px;
+  border-left: 4px solid var(--gold);
+}
+
+.cv-box h3 { font-size: 25px; margin-bottom: 10px; }
+.cv-box p { color: #d0d9e5; }
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.contact-box {
+  padding: 28px;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.contact-box a { color: #9b762e; }
+
+/* FOOTER */
+
+footer {
+  background: #0b1728;
+  padding: 30px 0;
+  color: #b9c4d3;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer strong { color: var(--gold); }
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+  .nav-inner {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  .stats-grid { grid-template-columns: repeat(2,1fr); }
+
+  .contact-grid { grid-template-columns: 1fr; }
+
+  .research-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero { padding: 75px 0; }
+
+  section { padding: 60px 0; }
+}
+.facts{list-style:none}.facts li{margin-bottom:10px}
+.research-item a{white-space:nowrap}.research-item{gap:20px}
+@media(max-width:700px){.nav-inner{flex-direction:column;padding:12px 0;gap:8px}.nav-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px 16px}.research-item{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+
+<body>
+
+<nav><div class="nav-inner"><a class="logo" href="#home">AS.</a><div class="nav-links"><a href="#about">Profile</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a><a href="Adarsh_Shukla_Assistant_Professor_CV.pdf" class="nav-cta" target="_blank">Academic CV</a></div></div></nav>
+<header class="hero" id="home"><div class="container"><div class="eyebrow">Open to Assistant Professor positions · Computer Science</div>
+<h1>Adarsh Shukla</h1><h2>Ph.D. Scholar · Computer Science Educator · Software Engineer</h2>
+<p>I bring 8+ years of enterprise software engineering to the classroom, alongside doctoral research in Artificial Intelligence and Indian Classical Music. My aim is to help students connect core concepts with the way software is built today.</p>
+<div class="buttons"><a href="Adarsh_Shukla_Assistant_Professor_CV.pdf" class="btn btn-gold" target="_blank">Download CV</a><a href="mailto:this.adarsh@gmail.com" class="btn btn-outline">Email Me</a></div></div></header>
+<div class="stats"><div class="container stats-grid"><div class="stat"><strong>8+</strong><span>Years in software engineering</span></div><div class="stat"><strong>Ph.D.</strong><span>In progress: AI &amp; Music</span></div><div class="stat"><strong>M.Sc.</strong><span>Computer Science, SPPU</span></div><div class="stat"><strong>CSM</strong><span>Certified ScrumMaster</span></div></div></div>
+<section id="about" class=""><div class="container"><div class="section-heading"><small>Academic Profile</small><h2>Why I Teach</h2></div><p class="intro">I am an interdisciplinary Ph.D. scholar and Assistant Tech Lead based in Pune. In industry I design systems, review code, lead engineering teams and help onboard developers. I want to bring that practice into higher education through demonstrations, guided coding, case studies and project-based learning.</p><div class="grid" style="margin-top:30px"><div class="card"><h3>Industry in the classroom</h3><p>Examples drawn from real enterprise development: architecture, databases, APIs, deployment and teamwork.</p></div><div class="card"><h3>Research-minded</h3><p>Active doctoral work in signal processing and machine learning, which can inform student projects.</p></div><div class="card"><h3>Mentorship</h3><p>Support in turning requirements into working applications, building portfolios and troubleshooting.</p></div></div></div></section>
+<section id="teaching" class="section-dark"><div class="container"><div class="section-heading"><small>Teaching</small><h2>Areas I Can Teach &amp; Mentor</h2></div><div class="skill-group"><h3>Core Computer Science</h3><div class="tags"><span class="tag">Software Engineering</span><span class="tag">Database Management Systems</span><span class="tag">Systems Architecture</span></div></div><div class="skill-group"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">PHP</span></div></div><div class="skill-group"><h3>Full-Stack Development</h3><div class="tags"><span class="tag">React.js</span><span class="tag">Node.js / Express.js</span><span class="tag">Laravel</span><span class="tag">REST APIs</span><span class="tag">GraphQL</span><span class="tag">MySQL</span></div></div><div class="skill-group"><h3>Engineering Practice</h3><div class="tags"><span class="tag">Git / GitHub</span><span class="tag">Code Review</span><span class="tag">Agile / Scrum</span><span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">AWS</span></div></div><div class="grid" style="margin-top:30px"><div class="card"><h3>Concept first</h3><p>Begin with the underlying idea, then show it working in code.</p></div><div class="card"><h3>Learn by building</h3><p>Guided coding and projects that move from frontend to backend to database.</p></div><div class="card"><h3>Career readiness</h3><p>Version control, debugging, reviews and collaboration as everyday habits.</p></div></div></div></section>
+<section id="research" class="section-light"><div class="container"><div class="section-heading"><small>Research</small><h2>Computational Analysis &amp; AI for Indian Classical Music</h2></div><p class="intro">My doctoral work explores signal-processing and machine-learning approaches to computational musicology, with a view to open, web-based tools.</p><div class="grid" style="margin-top:30px"><div class="card"><h3>Raga detection</h3><p>Automated raga identification and swar trajectory modelling.</p></div><div class="card"><h3>Onset &amp; pitch</h3><p>Attack/onset detection, pitch tracking and microtonal tuner algorithms.</p></div><div class="card"><h3>Voice &amp; acoustics</h3><p>Acoustic modelling and vocal audio synthesis.</p></div></div><p class="intro" style="margin-top:25px">Supervisors: Dr. Rebakah Geddam (Ph.D. Advisor) and Dr. Makarand Velankar (Co-Guide).</p><h3 style="margin:35px 0 20px">Research Writing Samples</h3><div class="research-item"><div><h3>From Udāna Vāyu to Sthāna–Prayatna</h3><p>Working paper · Mapping shruti, vocal fold mechanics and articulatory resonance across Ayurveda, Pāṇinian phonetics and modern voice science</p></div><a href="Shruti%2C%20Laryngeal%20Mechanics%2C%20and%20Articulatory%20Resonance%20Across%20Ayurveda%20and%20P%C4%81%E1%B9%87inian%20Phonetics%20%281%29.pdf" target="_blank">Read PDF ↗</a></div><div class="research-item"><div><h3>Microtonal Intonation and Vocal Strain in Classical Singing</h3><p>Review manuscript · Biomechanical, mucosal and auditory–motor determinants</p></div><a href="Clinical%20Review_%20Biomechanical%2C%20Mucosal%2C%20and%20Auditory%E2%80%93Motor%20Determinants%20of%20Microtonal%20Intonation%20and%20Vocal%20Strain%20in%20Classical%20Singing%20%281%29.pdf" target="_blank">Read PDF ↗</a></div></div></section>
+<section id="experience" class=""><div class="container"><div class="section-heading"><small>Experience</small><h2>Industry Experience</h2></div><div class="timeline"><div class="timeline-item"><span class="date">Dec 2022 – Present</span><h3>Assistant Tech Lead, Nagarro</h3><p>Architecting modular enterprise applications, leading cross-functional teams, conducting code reviews, implementing CI/CD and optimising databases.</p></div><div class="timeline-item"><span class="date">Sep 2021 – Dec 2022</span><h3>Senior Engineer / Associate System Analyst, Wunderman Thompson</h3><p>Headless commerce with GraphQL and PWA technology; optimised query resolvers and data pipelines.</p></div><div class="timeline-item"><span class="date">Jan 2019 – Aug 2021</span><h3>Software Engineer &amp; Developer Roles</h3><p>Dentsu World Services, Eastern Enterprise, Seniority.in and Ranosys: business integrations, deployment automation and production support.</p></div></div></div></section>
+<section id="education" class="section-light"><div class="container"><div class="section-heading"><small>Qualifications</small><h2>Education &amp; Credentials</h2></div><div class="grid" style="margin-top:30px"><div class="card"><h3>Ph.D. (In Progress)</h3><p>Indian Classical Music &amp; Artificial Intelligence</p></div><div class="card"><h3>M.Sc. Computer Science</h3><p>Savitribai Phule Pune University, Pune</p></div><div class="card"><h3>UGC-NET</h3><p>Appearing, December 2026 cycle</p></div><div class="card"><h3>SWAYAM: Digital Forensics</h3><p>4-credit course, consolidated score 80%. Proctored exam, December 2025.</p></div><div class="card"><h3>Certified ScrumMaster</h3><p>Scrum Alliance, July 2024</p></div><div class="card"><h3>Adobe Certified Professional</h3><p>Magento Commerce Developer</p></div><div class="card"><h3>International Exposure</h3><p>Completed a 3-hour module, “AI in Cybersecurity – Defending the Digital Future”, FPT University, Vietnam.</p></div></div></div></section>
+<section id="contact" class=""><div class="container"><div class="section-heading"><small>Contact</small><h2>Let’s Talk About Faculty Opportunities</h2></div><p class="intro">I welcome conversations about Assistant Professor positions, guest lectures and research collaboration.</p><div class="contact-grid" style="margin-top:30px"><div class="contact-box"><h3>Email</h3><p><a href="mailto:this.adarsh@gmail.com">this.adarsh@gmail.com</a></p><h3 style="margin-top:20px">Location</h3><p>Pune, Maharashtra, India</p></div><div class="contact-box"><h3>Profiles</h3><p><a href="https://linkedin.com/in/this-adarsh" target="_blank">LinkedIn ↗</a></p><p><a href="https://github.com/this-adarsh" target="_blank">GitHub ↗</a></p><p><a href="Adarsh_Shukla_Assistant_Professor_CV.pdf" target="_blank">Academic CV ↗</a></p></div></div></div></section>
+<footer><div class="container"><p><strong>Adarsh Shukla</strong></p><p>© 2026 Adarsh Shukla</p></div></footer>
+</body>
+</html>
