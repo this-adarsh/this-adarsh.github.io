@@ -1,7 +1,14 @@
 /* ==========================================================================
    Self-Voice Model: simulation engine (runs in the browser AND in Node)
-   Model:  S = sum(weight_i * match_i), weight_i ~ 1 / noise_i^2
-   Clues:  A = sound, B = body/bone vibration, P = brain's motor prediction
+   Implements Equation (1) from Section 3.2 & Section 4.7 (Finding 7):
+     S = sum(w_i * x_i),  w_i = (1 / sigma_i^2) / sum(1 / sigma_j^2)
+   Clues:  A = acoustic input, B = bodily/bone vibration, P = motor prediction
+   Conceptual basis:
+     - Reliability-weighted cue combination: Ernst & Banks (2002)
+     - Air/bone transmission: Reinfeldt et al. (2010); Stenfelt & Goode (2005)
+     - Filtering & own-voice similarity: Kimura & Yotsumoto (2018)
+     - Vibrotactile self-other discrimination: Orepic et al. (2023)
+     - Five-component self-voice framework: Orepic & Pinheiro (2026)
    ALL DEFAULT NUMBERS ARE ASSUMPTIONS, NOT MEASUREMENTS.
    ========================================================================== */
 (function (root) {
