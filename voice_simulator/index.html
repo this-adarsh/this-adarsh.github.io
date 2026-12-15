@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Voice Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Self-Voice Simulator</h1>
+  <p>Why does a recording of your voice sound different? Change the assumptions on the left and watch the model's predictions change.</p>
+  <p class="warn"><b>Illustration only.</b> Every number here is an assumption, not a measurement. The simulator shows what the model predicts under those assumptions; it is <b>not</b> evidence that the model is true.</p>
+</header>
+
+<main>
+  <aside id="controls">
+    <h2>Assumptions</h2>
+    <div class="presets">
+      <button data-preset="default">Default (large effects)</button>
+      <button data-preset="modest">Modest effects</button>
+    </div>
+    <div id="sliders"></div>
+    <label class="check"><input type="checkbox" id="useServer"> Run on Node server (/api/simulate)</label>
+    <button id="run" class="primary">Run simulation</button>
+    <button id="csv">Download data (CSV)</button>
+    <p id="status" class="muted"></p>
+  </aside>
+
+  <section id="results">
+    <div class="cards" id="cards"></div>
+    <div class="grid">
+      <div class="panel"><h3>Self-other discrimination (d′)</h3><canvas id="chartDprime"></canvas></div>
+      <div class="panel"><h3>Perceived similarity (0–100)</h3><canvas id="chartSim"></canvas></div>
+      <div class="panel"><h3>Which clues the brain trusts</h3><canvas id="chartWeights"></canvas></div>
+      <div class="panel"><h3>Exposure vs familiarity (plain playback)</h3><canvas id="chartScatter"></canvas></div>
+      <div class="panel wide"><h3>Statistical power for the vibration effect (P2)</h3><canvas id="chartPower"></canvas>
+        <p class="muted">Share of repeated experiments reaching p &lt; .05. It is only informative when effects are realistically small.</p></div>
+    </div>
+    <h3>Propositions</h3><div id="props"></div>
+    <h3>Condition means</h3><div id="meansTable"></div>
+    <h3>Paired contrasts</h3><div id="contrastTable"></div>
+  </section>
+</main>
+
+<!-- Chart.js (pinned version) for the charts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="simulation.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
