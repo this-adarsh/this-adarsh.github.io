@@ -10,7 +10,7 @@
 <header>
   <h1>Self-Voice Simulator</h1>
   <p>Why does a recording of your voice sound different? Change the assumptions on the left and watch the model's predictions change.</p>
-  <p class="warn"><b>Illustration only.</b> Every number here is an assumption, not a measurement. The simulator shows what the model predicts under those assumptions; it is <b>not</b> evidence that the model is true.</p>
+  <p class="warn"><b>Note:</b> These numbers are starting assumptions, not real lab measurements. This tool shows what the model predicts if those assumptions hold—it isn't proof that the model is right.</p>
 </header>
 
 <main>
@@ -43,6 +43,22 @@
     <p class="muted">Built on reliability-weighted cue combination (Ernst &amp; Banks, 2002) and the self-voice framework (Orepic &amp; Pinheiro, 2026), drawing on Reinfeldt et al. (2010), Kimura &amp; Yotsumoto (2018), and Orepic et al. (2023). The default numbers here are just starting assumptions—real data is needed before using the power curve to plan a study.</p>
   </section>
 </main>
+
+<footer class="muted" style="max-width: 1100px; margin: 24px auto; padding: 0 16px; font-size: 0.85rem;">
+  <h4>Model &amp; Calculation</h4>
+  <p>Each listening condition uses the available cues <em>C</em> &sube; {<em>A</em>, <em>B</em>, <em>P</em>} (acoustic input, bodily/bone vibration, motor prediction). A self-attribution score is computed as a reliability-weighted sum:</p>
+  <p><code>S = &Sigma;<sub>i&isin;C</sub> w<sub>i</sub> x<sub>i</sub></code>, where <code>w<sub>i</sub> = (1 / &sigma;<sub>i</sub>&sup2;) / &Sigma;<sub>j&isin;C</sub> (1 / &sigma;<sub>j</sub>&sup2;)</code></p>
+  <p>For each virtual participant (<em>N</em> = 120, 80 trials per condition), self–other discrimination <code>d&prime;</code> is derived from hit and false-alarm rates around the midpoint cutoff <code>(S<sub>own</sub> + S<sub>other</sub>) / 2</code>, while <code>similarity</code> and <code>familiarity</code> are scaled to 0–100 with added participant noise.</p>
+
+  <h4>References</h4>
+  <ul>
+    <li>Ernst, M. O., &amp; Banks, M. S. (2002). Humans integrate visual and haptic information in a statistically optimal fashion. <em>Nature</em>, 415, 429–433.</li>
+    <li>Kimura, M., &amp; Yotsumoto, Y. (2018). Auditory traits of "own voice". <em>PLOS ONE</em>, 13(6), e0199443. <a href="https://doi.org/10.1371/journal.pone.0199443" target="_blank" rel="noopener">doi:10.1371/journal.pone.0199443</a></li>
+    <li>Orepic, P., Kannape, O. A., Faivre, N., &amp; Blanke, O. (2023). Bone conduction facilitates self-other voice discrimination. <em>Royal Society Open Science</em>, 10(2), 221561. <a href="https://doi.org/10.1098/rsos.221561" target="_blank" rel="noopener">doi:10.1098/rsos.221561</a></li>
+    <li>Orepic, P., &amp; Pinheiro, A. P. (2026). From voice to self: An integrative framework on self-voice processing. <em>Perspectives on Psychological Science</em>, 21(5), 455–487. <a href="https://doi.org/10.1177/17456916261422585" target="_blank" rel="noopener">doi:10.1177/17456916261422585</a></li>
+    <li>Reinfeldt, S., Ostli, P., Hakansson, B., &amp; Stenfelt, S. (2010). Hearing one's own voice during phoneme vocalization—Transmission by air and bone conduction. <em>The Journal of the Acoustical Society of America</em>, 128(2), 751–762. <a href="https://doi.org/10.1121/1.3458855" target="_blank" rel="noopener">doi:10.1121/1.3458855</a></li>
+  </ul>
+</footer>
 
 <!-- Chart.js (pinned version) for the charts -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
